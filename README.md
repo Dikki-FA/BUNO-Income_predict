@@ -1,27 +1,13 @@
-# Income Prediction App (BUNO Team)
+untuk menggunakan aplikasi ini silahkan instal requirement dengan cara:
+1. Pastikan sudah ada teks editor seperti VScode dengan python yang sudah terinstal
+2. buka file app.py di teks editor
+3. lalu jalankan terminal dan install requirement dengan ketik 'pip install -r requirements.txt'
+4. jika sudah terinstal semua maka jalankan dengan 'python -m streamlit run app.py'
+5. silahkan lakukan prediksi dengan fitur/indikator yang ada, maka akan memprediksi apakah pendapatan '<=50K' atau '>50k' per tahun
 
-A simple yet elegant **Streamlit web application** that predicts whether a person earns more than \$50K per year based on demographic and work-related attributes.  
-Built using **LightGBM** and designed with a **dark modern UI**.
+Hasil deployment dari google colab:
+https://colab.research.google.com/drive/13AenXE8pd2YJz4b1xi7lFmR3LB4REJYA?usp=sharing
 
----
+data diambil dari kaggle:
+https://www.kaggle.com/code/tawfikelmetwally/census-income-analysis-and-modeling/input
 
-## Features
-- Interactive form with **live input fields**
-- Supports numerical and categorical data
-- Predicts using a **pre-trained LightGBM model**
-- Displays probability and prediction result
-- Fully responsive **dark gradient UI**
-- Minimalist **footer** and custom button design
-
----
-
-## Tech Stack
-- **Python 3.10+**
-- **Streamlit**
-- **pandas**
-- **joblib**
-- **LightGBM**
-
----
-
-## 📂 Project Structure
